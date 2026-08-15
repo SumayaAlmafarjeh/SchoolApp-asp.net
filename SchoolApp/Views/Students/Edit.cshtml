@@ -1,0 +1,33 @@
+﻿@model Student
+
+<div class="container my-5" style="max-width: 550px;">
+    <div class="card custom-table-card p-4">
+        <div class="d-flex align-items-center mb-4">
+            <a href="/Students/Index" class="btn btn-outline-secondary btn-sm me-3 rounded-2">
+                <i class="bi bi-arrow-left"></i>
+            </a>
+            <h3 class="fw-bold text-dark m-0">Edit Student</h3>
+        </div>
+
+        <form method="post" action="/Students/Edit">
+           
+            <input type="hidden" asp-for="Id" />
+
+            <div class="mb-3">
+                <label class="form-label fw-medium text-secondary">Student Name</label>
+                <input asp-for="name" class="form-control form-control-lg rounded-3 fs-6" placeholder="Enter student name" required />
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label fw-medium text-secondary">Student Age</label>
+                <input asp-for="Age" type="number" class="form-control form-control-lg rounded-3 fs-6" placeholder="Enter student age" required />
+            </div>
+
+            <div class="d-grid gap-2">
+                <button type="submit" class="btn btn-primary btn-lg rounded-3 fs-6 fw-medium">
+                    <i class="bi bi-save me-1"></i> Save Changes
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
